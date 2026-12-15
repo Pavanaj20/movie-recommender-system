@@ -1,7 +1,7 @@
 # 🎬 Movie Recommender System
 
 A content-based recommender over 4,800 movies from the TMDB 5000 dataset.
-**Live demo:** [your-link.streamlit.app](https://movie-recommender-system-pavanaj.streamlit.app)
+**Live demo:** [movie-recommender-system-pavanaj.app](https://movie-recommender-system-pavanaj.streamlit.app)
 
 ![screenshot](Screenshot.png)
 
